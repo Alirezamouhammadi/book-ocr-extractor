@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local OCR language data (do not commit binary traineddata files)
+tessdata/
+*.traineddata
+
+# Generated outputs and local test material
+output/
+outputs/
+case*/
+pages/
+duplicates/
+book.txt
+book.docx
+report.json
+
+# Videos and large media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
